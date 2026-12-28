@@ -1,0 +1,13 @@
+node_modules/
+dist/
+LoopMukt.html
+.git/
+.env*
+.secrets/
+.aws/
+amplify.local.json
+*.log
+*.pem
+*.key
+.vscode/
+docs/

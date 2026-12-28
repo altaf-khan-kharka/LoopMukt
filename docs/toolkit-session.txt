@@ -1,0 +1,20 @@
+Wed Dec 23 10:20:52 UTC 2026
+aws-cli/2.44.7 Python/3.14.10 Linux/6.18.64 exe/x86_64.debian.13
+$ aws agent-toolkit add-skill --skill-name aws-amplify --agent codex
+  Installed aws-amplify (v3) to Codex — ~/.agents/skills/.
+$ aws agent-toolkit list-installed-skills --agent codex
+{
+    "skills": [
+        {
+            "agent": "Codex",
+            "name": "aws-amplify",
+            "path": "<workspace>/setup/agent/.agents/skills/aws-amplify/SKILL.md"
+        }
+    ]
+}
+
+Wed Dec 23 10:21:13 UTC 2026
+$ aws amplifygen3 local init --app loopmukt --type frontend-only --skip-install
+Using an AI coding agent? Install the Amplify Gen 3 skill so the agent knows the Gen 3 commands and config:
+  aws agent-toolkit add-skill --skill-name aws-amplify
+{"ok": true, "data": {"app": "loopmukt", "type": "frontend-only", "config": "amplify.jsonc (created)", "path": "<workspace>/loopmukt"}, "next_steps": ["aws amplifygen3 deploy"]}

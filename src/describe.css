@@ -1,0 +1,199 @@
+.caseActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.describe .samples,
+.describe .private,
+.describe .quote,
+.describe .compare {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.describe .samples {
+  flex-wrap: wrap;
+  margin: 18px 0 22px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.describe .samples button {
+  background: #e9f6ef;
+  color: #076547;
+  border: 1px solid #c0e1d0;
+  padding: 6px 12px;
+  border-radius: 100px;
+  font-size: 13px;
+}
+.describe .samples button:hover {
+  background: #d7f1e4;
+}
+.describe label {
+  font-weight: 750;
+  font-size: 14px;
+}
+.describe textarea {
+  display: block;
+  border: 1px solid #a4cdbd;
+  background: #fcfffd;
+  color: var(--ink);
+  font: inherit;
+  width: 100%;
+  margin: 9px 0;
+  line-height: 1.65;
+  border-radius: 12px;
+  padding: 14px;
+  resize: vertical;
+  min-height: 115px;
+}
+.describe textarea:focus {
+  outline: 2px solid #0e795f;
+  outline-offset: 2px;
+}
+.describe .private {
+  font-size: 12px;
+  color: var(--muted);
+}
+.describe .private span:last-child {
+  margin-left: auto;
+}
+.describe .private svg {
+  flex: none;
+}
+.describe .suggested {
+  background: #f5f9f7;
+  border: 1px solid #e2eae4;
+  padding: 10px 13px 15px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+}
+.describe .quote {
+  justify-content: space-between;
+  font-weight: 650;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #28483e;
+  margin-bottom: 5px;
+  overflow-wrap: anywhere;
+}
+.describe .quote .icon {
+  height: 30px;
+  min-width: 29px;
+}
+.describe .quote b {
+  display: inline-block;
+  border-radius: 50%;
+  text-align: center;
+  padding: 1px;
+  background: #dcefe4;
+  color: #155340;
+  width: 21px;
+  margin-right: 4px;
+}
+.describe .compare {
+  align-items: flex-end;
+  gap: 5px;
+}
+.describe .compare .icon {
+  color: var(--green);
+  min-width: 25px;
+  margin-bottom: 4px;
+}
+.describe .compare label {
+  font-weight: 650;
+  font-size: 12px;
+  color: var(--muted);
+  min-width: 0;
+  flex: 1;
+}
+.describe .compare input {
+  margin-top: 4px;
+  color: var(--ink);
+}
+.describe .unclear {
+  background: #fff5e7;
+  color: #804217;
+  font-size: 14px;
+  padding: 12px 15px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+.describe .unclear p {
+  margin: 4px 0;
+  color: inherit;
+  font-size: 13px;
+}
+.describe .unclear ul {
+  padding-left: 15px;
+  overflow-wrap: anywhere;
+  margin: 5px 0;
+}
+.describe h3 {
+  margin-bottom: 6px;
+}
+.describe .back {
+  margin: -4px 0 10px -6px;
+}
+.describe .modalEnd {
+  margin-top: 16px;
+  padding-top: 15px;
+}
+@media (max-width: 980px) {
+  .caseActions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .caseActions button {
+    min-height: 38px;
+    padding: 9px 10px;
+  }
+}
+@media (max-width: 780px) {
+  .heading:has(.caseActions) {
+    display: block;
+  }
+  .heading:has(.caseActions) p {
+    margin-top: 5px;
+  }
+  .caseActions {
+    flex-direction: row;
+    margin-top: 14px;
+    flex-wrap: wrap;
+  }
+  .caseActions .solid {
+    flex: 1;
+  }
+  .caseActions button {
+    font-size: 13px;
+    white-space: normal;
+  }
+}
+@media (max-width: 500px) {
+  .describe .compare {
+    align-items: stretch;
+    flex-direction: column;
+    position: relative;
+    gap: 12px;
+    padding-right: 34px;
+  }
+  .describe .compare .icon {
+    position: absolute;
+    right: -9px;
+    top: 37%;
+    transform: rotate(90deg);
+  }
+  .describe .quote {
+    font-size: 13px;
+  }
+  .describe .samples {
+    gap: 5px;
+  }
+  .describe .samples button {
+    padding: 6px 10px;
+  }
+}
+@media (max-width: 780px) {
+  .heading .caseActions {
+    display: flex;
+  }
+}

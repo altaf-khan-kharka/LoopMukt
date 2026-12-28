@@ -1,0 +1,62 @@
+Wed Dec 23 10:23:53 UTC 2026
+$ node --version
+v24.24.0
+$ npm ci
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+added 22 packages in 3s
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+$ npm test
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> loopmukt@0.1.0 test
+> node --experimental-strip-types --test test/*.test.mjs
+
+✔ loan, scholarship and internship examples in both languages (3.893715ms)
+✔ one waived requirement makes a valid order without editing source rules (3.791715ms)
+✔ multiple disconnected loops are identified sequentially (0.222905ms)
+✔ parallel prerequisites and a shared leaf are not a cycle (0.304087ms)
+✔ exclude edges leading to the loop even with a repeated label (0.193981ms)
+✔ normalizes student ID and identifies a fee receipt (0.879113ms)
+✔ missing and ambiguous entries are left for review (0.351318ms)
+✔ one common rule breaks both overlapping loops (0.200391ms)
+✔ no single change can break two independent cycles (0.583137ms)
+✔ ranked choices agree with exhaustive removal on every three-node directed graph (33.988532ms)
+✔ aid demo exposes only one shared dependency, even after a partial change (0.622867ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 246.283828
+$ npm run build
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> loopmukt@0.1.0 build
+> tsc --noEmit && vite build && node scripts/notices.mjs
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 1703 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.71 kB │ gzip:  0.42 kB
+dist/assets/index-U57aw4Tv.css   46.34 kB │ gzip: 28.91 kB
+dist/assets/index-3wkHcEZw.js   260.51 kB │ gzip: 82.00 kB
+✓ built in 2.84s
+$ node scripts/offline.mjs
+SHA-256
+2beb69219aebf2067009dba9fb971d5e3951a1ab62115589e12cd9e69500fcfa  amplify.jsonc
+9b82e15a15070ae87a9e5bbc14825698171d9f75f2ad3c39896c8bd81ecea2f0  package-lock.json
+e383335fe3db3a600efbd0490835eb8856f81e67a9f2f96180761457c6ccdd62  dist/index.html
+404d4a9b6153b585d05ab8ee78b6e2116789fc29f6b311f47140e18bcec500ac  dist/assets/index-3wkHcEZw.js
+39c740ae85020d9fe632d1d86c5f154d18a88b244a97f46983b04e3de32f6c59  dist/assets/index-U57aw4Tv.css
+c17c95d63c0c274b24f4b752eccd465a3d962cb7a59ccf3e0c07c34a778016f9  LoopMukt.html
+Additional local QA using Playwright and Chromium
+PASS 1366 static server loan, aid, draft, reset, custom, sorting, import, export, Hindi, width checks
+PASS 360 offline file loan, aid, draft, reset, custom, sorting, import, export, Hindi, width checks
